@@ -1,35 +1,18 @@
-<div align="center">
+<picture><img src=".github/cover.svg" width="100%" alt="EventHub"></picture>
 
-<img src="docs/banner.jpg" alt="EventHub — event management platform" width="100%" />
+**EventHub** connects ticket sales, organizer payment review and admission scanning in a single MERN application.
 
-# EventHub
-
-**A full-stack event management platform for organizers and attendees.**
-
-Discover events · Sell tickets · Verify UPI payments · Scan attendees in with QR codes · Build a community
-
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=white)](https://react.dev)
-[![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev)
-[![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
-[![Express](https://img.shields.io/badge/Express-4-000000?style=flat-square&logo=express&logoColor=white)](https://expressjs.com)
-[![MongoDB](https://img.shields.io/badge/MongoDB-8-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com)
-[![License](https://img.shields.io/badge/License-ISC-blue?style=flat-square)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](#contributing)
-
-</div>
-
----
+[Browse events](https://event-hub-84xa.vercel.app/events) · [Screenshots](#screenshots) · [Getting started](#getting-started) · [API reference](#api-reference) · [Quality checks](#quality-checks)
 
 ## Overview
 
-EventHub is a MERN stack application that covers the full life of an event: an organizer publishes
-an event with tiered tickets, attendees book and pay over UPI, the organizer verifies each payment,
-a QR-coded ticket is issued on confirmation, and staff scan it at the door with live attendance
-stats. Alongside that, attendees can browse a calendar, discover venues, review them, and connect
-with other people in the community.
+| Role | Workflow |
+| --- | --- |
+| Organizer | Publish an event, set ticket tiers and review UPI payment submissions. |
+| Attendee | Find a venue, book a ticket and retrieve a QR code after approval. |
+| Door staff | Scan confirmed tickets and monitor attendance. |
 
-Built with **JWT authentication**, **role-aware authorization**, and a design system that works from
-mobile to desktop.
+Use sample data for demonstrations and keep real payment details out of test bookings.
 
 ## Live deployment
 
